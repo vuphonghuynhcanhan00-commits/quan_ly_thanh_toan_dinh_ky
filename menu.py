@@ -37,7 +37,7 @@ def chay_menu(ql, hom_nay, hoi=input):
             print("Đã kết thúc.")
             return
         elif chon == "1":
-            goi = {c: hoi(f"  {c}: ") for c in COT[:-1]}
+            goi = {c: hoi(f"  {c}: ") for c in COT[:7]}
             in_ket_qua(ql.them_goi(**goi))
         elif chon == "2":
             in_bang(ql.danh_sach(), ("trang_thai",))
